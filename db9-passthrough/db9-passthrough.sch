@@ -21,6 +21,7 @@ F 0 "J3" H 3530 2696 50  0000 L CNN
 F 1 "DB9_Female" H 3530 2605 50  0000 L CNN
 F 2 "Connector_Dsub:DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset9.40mm" H 3350 2650 50  0001 C CNN
 F 3 " ~" H 3350 2650 50  0001 C CNN
+F 4 "C141882" H 3350 2650 50  0001 C CNN "LCSC"
 	1    3350 2650
 	1    0    0    -1  
 $EndComp
@@ -32,6 +33,7 @@ F 0 "J1" H 1118 1958 50  0000 C CNN
 F 1 "DB9_Male" H 1118 2049 50  0000 C CNN
 F 2 "Connector_Dsub:DSUB-9_Male_Horizontal_P2.77x2.84mm_EdgePinOffset9.40mm" H 1200 2650 50  0001 C CNN
 F 3 " ~" H 1200 2650 50  0001 C CNN
+F 4 "C141880" H 1200 2650 50  0001 C CNN "LCSC"
 	1    1200 2650
 	-1   0    0    1   
 $EndComp
